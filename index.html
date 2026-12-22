@@ -10,11 +10,23 @@
 </head>
 
 <body>
-<header>
-    <nav>
-        <div class="logo">Emmanuel</div>
 
-        <ul>
+    <canvas id="particle-canvas"></canvas>
+
+    <div class="custom-cursor"></div>
+    <div class="cursor-glow"></div>
+
+    <div class="scroll-progress">
+        <div class="scroll-progress-bar"></div>
+    </div>
+<header class="site-header">
+    <nav class="navbar">
+
+        <div class="logo">
+            Emmanuel<span>.</span>
+        </div>
+
+        <ul class="nav-links">
             <li><a href="#about">About Me</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#skills">Skills</a></li>
@@ -26,31 +38,49 @@
 </header>
 <section class="hero">
     <div class="hero-content">
-        <p class="greeting">WELCOME TO MY PORTFOLIO</p>
-
-        <hi>Emmanuel Chisanga</hi>
-
-        <h2>Computer Science student</h2>
-
-        <p class="description">
-            I am passionate about technology, programming, cyber security, and web development.
-            I am building my skills by learning and creating practical projects.
+        <p class="greeting">
+            <span class="status-dot"></span>
+            WELCOME TO MY DIGITAL WORLD
         </p>
 
-        <a href="#projects" class="btn">View My Education</a>
+        <h1>
+            Hi, I'm<span> Emmanuel Chisanga</span>
+        </h1>
+
+        <h2>
+            Computer Science student
+        <span class="typing-text">& Creative Developer</span>
+    </h2>
+
+        <p class="description">
+            passionate about technology, programming, Cybersecurity,
+             and web development. I enjoy transforming ideas into
+              creative digital experiences while continuously developing my technical skills.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">Explore My Projects</a>
+            <a href="#about" class="btn btn-secondary">Discover My Story</a>
+        </div>
+
+        <div class="social-links">
+        <a href="https://github.com/emmanuelmj31"
+        target="_blank"
+        rel="noopener noreferrer">
+        Github
+        </a>
+        </div>
+
     </div>
 
     <div class="profile-image">
-        <img src="images/profile.jpg.jpg" alt="Emmanuel Chisanga">
-    </div>
-
-    <div class="social-links">
-        <a href="https://github.com/emmanuelmj31" target="_blank">GitHub</a>
+        <img src="images/profile.jpg.jpg"
+        alt="Portrait of Emmanuel Chisanga">
     </div>
 
 </section>
 
-<section id="about" class="about">
+<section id="about" class="about">  
 
     <div class="section-title">
         <p>Who I Am</p>
@@ -67,6 +97,23 @@
             I am currently developing my technical skills and building practical projects as I learn more about computing and information technology.
         </p>
     </div>
+
+    <div class="about-highlights">
+        <div class="highlight-card">
+            <h3>My Focus</h3>
+            <p>Programming, Cybersecurity and Web Development.</p>
+        </div>
+
+        <div class="highlight-card">
+            <h3>My Journey</h3>
+            <p>Learning Computer Science and building practical projeccts.</p>
+        </div>
+
+        <div class="highlight-card">
+            <h3>My Goal</h3>
+            <p>Becoming a skilledd technology professional.</p>
+    </div>
+
 </section>
 
 <section id="education" class="education">
@@ -113,7 +160,7 @@
         <div class="certificate-card">
             <h3>Cybersecurity</h3>
             <p>
-                Developing knowledgeof cubersecurity, online safety, network security, and protecting computer systems.
+                Developing knowledge of cubersecurity, online safety, network security, and protecting computer systems.
             </p>
         </div>
 
@@ -154,7 +201,7 @@
         <div class="learning-card">
             <h3>Cybersecurity</h3>
             <p>
-                Learningabout network security, online safety, security principles, and protecting digital systems.
+                Learning about network security, online safety, security principles, and protecting digital systems.
             </p>
         </div>
 
@@ -165,11 +212,11 @@
 <section id="skills" class="skills">
 
     <div class="section-title">
-        <p>What I Know</p>
-        <h2>My skills</h2>
+        <p>WHAT I KNOW</p>
+        <h2>My Skills</h2>
     </div>
 
-    <div class="skill-conatiner">
+    <div class="skills-container">
 
         <div class="skill-card">
             <h3>HTML</h3>
@@ -195,6 +242,47 @@
 
 </section>
 
+<section id="technology" class="technology">
+    <div class="section-title">
+        <p>MY TOOLKIT</p>
+        <h2>Technologies I Use</h2>
+    </div>
+
+    <div class="technology-container">
+        <div class="technology-card">
+            <h3>HTML</h3>
+            <p>Web Structure</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>CSS</h3>
+            <p>Web Styling</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>C++</h3>
+            <p>Programming</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>VS Code</h3>
+            <p>Code Editor</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>GitHub</h3>
+            <p>Version Control</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>Cybersecurity</h3>
+            <p>Security Fundamentals</p>
+        </div>
+
+    </div>
+    
+</section>
+
 <section id="projects" class="projects">
     <div class="section-title">
         <p>My Work</p>
@@ -203,8 +291,8 @@
 
     <div class="project-container">
         <div class="project-card">
-            <img src="images/projects/portfolio-project.jpg.png" alt="Portfolio Website Screenshot">
             <h3>Portfolio Website</h3>
+            <img src="images/projects/portfolio-project.jpg.png" alt="Portfolio Website Screenshot">
 
             <p>
                 A personal portfolio website built using HTML and CSS to showcase my education, skills and projects.
@@ -526,8 +614,8 @@
 <section id="contact" class="contact">
     
     <div class="selection-title">
-        <p>Get In Touch</p>
-        <h2>Contact Me</h2>
+        <p>LET'S CONNECT</p>
+        <h2>Get In Touch</h2>
     </div>
 
     <div class="contact-content">
@@ -536,15 +624,20 @@
             If you would like to get in touch with me, you can contact me using the information below.
         </p>
 
-        <a href="mailto:echisanga757@gmail.com" class="contact-btn">
-            Email Me
-        </a>
+        <div class="contact-buttons"></div>
 
-        <a href="https://github.com/emmanuelmj31"
-        class="github-btn"
-        target="_blank">
-        Visit My GitHub
-    </a>
+         <a href="mailto:echisanga757@gmail.com" class="contact-btn">
+            Email Me
+         </a>
+
+         <a href="https://github.com/emmanuelmj31"
+           class="github-btn"
+           target="_blank"
+           rel="noopener noreferrer">
+           Visit My GitHub
+         </a>
+
+        </div>
 
     </div>
 
@@ -556,5 +649,285 @@
 </footer>
 
 <a href="#" class="top-btn">Top</a>
+
+<script>
+    const bar = document.querySelector(".scroll-progress-bar");
+
+    function updateProgress() {
+        const pageHeight = document.documentElement.scrollHeight;
+        const screenHeight = window.innerHeight;
+        const scrollAmount = window.scrollY;
+
+        const percentage = pageHeight > screenHeight
+        ? (scrollAmount / (pageHeight - screenHeight)) * 100
+        :0;
+
+        bar.style.width = percentage + "%";
+    }
+
+    window.addEventListener("scroll",updateProgress);
+    window.addEventListener("resize",updateProgress);
+
+    updateProgress();
+</script>
+<script>
+    //SCROLL REVEAL ANIMATION
+    const revealElements = document.querySelectorAll(
+        "section, .project-card, .education-card, .certificate-card, .technology-card, .learning-card, .contact-content"
+    );
+    const revealObserver = new IntersectionObserver((entries) => {
+
+    entries.forEach((entry) => {
+
+        if (entry.isIntersecting) {
+            entry.target.classList.add("reveal", "active");
+            revealObserver.unobserve(entry.target);
+        }
+    });
+
+}, {
+    threshold: 0.15
+});
+
+revealElements.forEach((element) => {
+    element.classList.add("reveal");
+    revealObserver.observe(element);
+});
+</script>
+
+<script>
+// ACTIVE NAVIGATION DETECTION
+const navLinks = document.querySelectorAll(
+    'nav a[href^="#"]'
+);
+const pageSelections = document.querySelectorAll(
+    'section[id]'
+);
+const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            navLinks.forEach((link) => {
+                link.classList.remove("active");
+            });
+
+            const activeLink = document.querySelector(
+                `.nav-links a[href="#${entry.target.id}"]`
+            );
+
+            if (activeLink) {
+                activeLink.classList.add("active");
+            }
+        }
+    });
+}, {
+    rootMargin: "-30% 0px -60% 0px"
+});
+pageSelections.forEach((selection) => {
+    sectionObserver.observe(selection);
+});
+</script>
+//CUSTOM CURSOR MOVEMENT
+<script>
+    const cursor = document.querySelector(".custom-cursor");
+    const cursorGlow = document.querySelector(".cursor-glow");
+
+    document.addEventListener("mousemove", (event) => {
+        cursor.style.left = event.clientX + "px";
+        cursor.style.top = event.clientY + "px";
+
+        cursorGlow.style.left = event.clientX + "px";
+        cursorGlow.style.top = event.clientY = "px";
+    });
+    //3D PROJECT CARD TILT
+    const projectCards = document.querySelectorAll(".project-card");
+    projectCards.forEach((card) => {
+        card.addEventListener("mousemove", (event) => {
+            const rect =card.getBoundingClientRect();
+
+            const x = event.clientX - rect.left;
+            const y = event.clientY - rect.top;
+
+            const centerX = rect.width/2;
+            const centerY = rect.height/2;
+
+            const rotateX = ((y - centerY) / centerY) * -6;
+            const rotateY = ((x - centerX) / centerX) * 6;
+
+            card.style.transform =`perspective(1000px) rotateX(${rotateX}deg)
+            rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+        });
+
+        card.addEventListener("mouseleave", () => {
+            card.style.transform = "";
+        })
+    });
+</script>
+//CURSOR HOVER INTERACTION
+<script>
+    const hoverElements = document.querySelectorAll(
+        "a, button, .project-card, .skill-card, .education-card, .certificate-card, .technology-card, .learning-card"
+    );
+
+    hoverElements.forEach((element) => {
+        element.addEventListener("mouseenter", () => {
+            cursor.classList.add("hover");
+            cursorGlow.classList.add("hover");
+        });
+
+        element.addEventListener("mouseleave", () => {
+            cursor.classList.remove("hover");
+            cursorGlow.classList.remove("hover");
+        });
+    });
+</script>
+// MAGNETIC BUTTON EFFECT
+<script>
+    const magneticButtons = document.querySelectorAll(
+        ".btn, .contact-btn, .github-btn, .project-card a"
+    );
+
+    magneticButtons.forEach((button) => {
+        button.addEventListener("mousemove", (event) => {
+            const rect = button.getBoundingClientRect();
+            const x = event.clientX - rect.left - rect.width/2;
+            const y = event.clientY - rect.top - rect.height/2;
+
+            button.style.teansform =bar`translate(${x*0.12}px)`;
+        });
+
+        button.addEventListener("mouseleave", () => {
+            button.style.transform= "";
+        });
+    });
+
+    //PARTICLE BACKGROUND
+    const canvas = document.getElementById("particle-canvas");
+    const ctx = canvas.getContext("2d");
+
+    let particles = [];
+
+    const mouse = {
+        x: null,
+        y: null,
+        radius: 120
+    };
+
+    window.addEventListener("mousemove", (event) => {
+        mouse.x = event.clientX;
+        mouse.y = event.clientY;
+    });
+
+    window.addEventListener("mouseout", () => {
+        mouse.x = null;
+        mouse.y = null;
+    });
+
+    function resizeCanavs() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+    }
+
+    class Particle {
+        constructor() {
+            this.x = Math.random() * canvas.width;
+            this.y = Math.random() * canvas.height;
+            this.size = Math.random() * 2.5 + 0.8;
+            this.speedX = (Math.random() - 0.5) * 0.5;
+            this.speedY = (Math.random() - 0.5) * 0.5
+        }
+
+        update() {
+            this.x += this.speedX;
+            this.y += this.speedY;
+
+            if (this.x > canvas.width) this.x = 0;
+            if (this.x < 0) this.x = canvas.width;
+            if (this.y > canvas.height) this.y = 0;
+            if (this.y < 0) this.y = canvas.height;
+
+            //MOUSE INTERACTION
+            if (mouse.x !== null && mouse.y !== null) {
+                const dx = this.x - mouse.x;
+                const dy = this.y - mouse.y;
+                const distance = Math.sqrt(dx * dx + dy * dy);
+
+                if (distance < mouse.radius && distance > 0) {
+                    const force = (mouse.radius - distance) / mouse.radius;
+
+                    this.x += (dx / distance) * force * 1.5;
+                    this.y +=(dy / distance) * force * 1.5;
+                }
+            }
+        }
+
+        draw() {
+            ctx.save();
+
+            ctx.shadowBlur = 15;
+            ctx.shadowColor = "#00e5ff";
+            ctx.fillStyle = "rgba(0, 229, 2255, 0.9)";
+
+            ctx.beginPath();
+            ctx.arc(this.x, this.y, this.size, 0, Math.PI*2);
+            ctx.fill();
+
+            ctx.restore();
+        }
+    }
+
+    function initParticles() {
+        particles = [];
+
+        for (let i = 0;i< 70; i++) {
+            particles.push(new Particle());
+        }
+    }
+
+    function connectParticles() {
+        for (let a = 0; a < particles.length; a++) {
+            for (let b = a + 1; b < particles.length; b++) {
+                const dx = particles[a] .x - particles[b] .x;
+                const dy = particles[a] .y - particles[b] .y;
+
+                const distance = Math.sqrt (dx * dx + dy * dy);
+
+                if (distance < 130) {
+                    const opacity = Math.pow(1 - distance / 130, 2);
+
+                    ctx.beginPath();
+                    ctx.strokeStyle = `rgba(0, 229, 255, ${opacity * 0.35})`;
+                    ctx.lineWidth = 0.7;
+
+                    ctx.moveTo(particles[a] .x, particles[a] .y);
+                    ctx.lineTo(particles[b] .x, particles[b] .y);
+
+                    ctx.stroke();
+                }
+            }
+        }
+    }
+
+    function animateParticles() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        particles.forEach((particle) => {
+            particle.update();
+            particle.draw();
+        });
+        connectParticles(); 
+
+        requestAnimationFrame(animateParticles);
+    }
+
+    resizeCanavs();
+    initParticles();
+    animateParticles();
+    console.log("Particle system started:", particles.length);
+
+    window.addEventListener("resize", () => {
+        resizeCanavs();
+        initParticles();
+    });
+</script>
 </body>
 </html>
