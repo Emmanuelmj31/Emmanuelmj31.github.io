@@ -726,7 +726,7 @@ pageSelections.forEach((selection) => {
     sectionObserver.observe(selection);
 });
 </script>
-//CUSTOM CURSOR MOVEMENT
+<!--CUSTOM CURSOR MOVEMENT-->
 <script>
     const cursor = document.querySelector(".custom-cursor");
     const cursorGlow = document.querySelector(".cursor-glow");
@@ -762,7 +762,7 @@ pageSelections.forEach((selection) => {
         })
     });
 </script>
-//CURSOR HOVER INTERACTION
+<!-- CURSOR HOVER INTERACTION -->
 <script>
     const hoverElements = document.querySelectorAll(
         "a, button, .project-card, .skill-card, .education-card, .certificate-card, .technology-card, .learning-card"
@@ -780,7 +780,7 @@ pageSelections.forEach((selection) => {
         });
     });
 </script>
-// MAGNETIC BUTTON EFFECT
+<!-- MAGNETIC BUTTON EFFECT -->
 <script>
     const magneticButtons = document.querySelectorAll(
         ".btn, .contact-btn, .github-btn, .project-card a"
@@ -845,7 +845,7 @@ pageSelections.forEach((selection) => {
             if (this.y > canvas.height) this.y = 0;
             if (this.y < 0) this.y = canvas.height;
 
-            //MOUSE INTERACTION
+            // MOUSE INTERACTION
             if (mouse.x !== null && mouse.y !== null) {
                 const dx = this.x - mouse.x;
                 const dy = this.y - mouse.y;
